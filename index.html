@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animation.css">
+</head>
+<body>
+
+<header>
+<div class="investo-header">
+<div class="logo"><img src="asset/Logo (1).svg " alt="investo logo">
+
+<input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+<nav>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Pricing</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="download-btn">
+<button>Download App</button>
+</div>
+
+</div>
+
+
+</div>
+</header>
+
+<section class="investo-hero">
+
+<div class="smart-finance">
+ <img class="shield-img" src="asset/shield.svg"> <h4 class="smart-living">Smart Finance, Smart Living </h4>
+</div>
+
+<h1>Revolutionizing Finance for a<br> 
+Better Tomorrow, Today</h1>
+
+<p class="fintech">Fintech services leverage technology to enhance financial<br> 
+processes, offering innovative solutions for banking</p>
+
+<div class="hero-btn">
+<button class="getstarted">Get Started</button>
+<button class="request-btn">Request a demo</button>
+</div>
+
+<div class="dashboard">
+
+<div class="phone">
+<img src="asset/iPhone 15 Pro Max White Titanium.svg" alt="iphone 15" class="iphone">
+</div>
+
+<div class="left-growth">
+<span class="arrow">↑</span>
+<span>347.23%</span>
+</div>
+
+<article class="income-card">
+<p class="total1">Total Income ⓢ</p>
+<h2 class="dollar">$234.98K</h2>
+
+<p class="growth-text">
+<span class="small-growth">↑</span>
+234.45%</p>
+</article>
+
+<article class="income-card2">
+<p class="total">Total Income ⓢ</p>
+<h2 class="dollar2">$567.34K</h2>
+</article>
+</div>
+
+
+</section>
+
+<!--Sponsors-->
+<section class="sponsor">
+<section class="sponsor">
+  <div class="population">
+    <h4>Trusted by Over 5,500+ Industry Leaders</h4>
+
+    <div class="marquee">
+      <div class="marquee-track">
+        <img class="sponsors-brand" src="asset/Frame 13.svg" alt="Trusted sponsors">
+        <img class="sponsors-brand" src="asset/Frame 13.svg" alt="" aria-hidden="true">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+  <section class="infotxt-section">
+  <div class="infotxt-img">
+    <div class="infotxt">
+      <h2 class="bank">
+        <span class="letters" data-text="Let’s Start Sending">Let’s Start Sending</span>
+        <br>
+        <span class="letters" data-text="Your Money">Your Money</span>
+      </h2>
+
+      <p class="bank-maintxt">
+        <span class="letters" data-text="By integrating advanced technologies, fintech reshapes the">By integrating advanced technologies, fintech reshapes the</span><br>
+        <span class="letters" data-text="financial landscape, making it more user-friendly and adaptive">financial landscape, making it more user-friendly and adaptive</span><br>
+        <span class="letters" data-text="to modern needs.">to modern needs.</span>
+      </p>
+
+      <div class="triple-info">
+        <div class="midthree">
+          <img src="asset/Frame 15.svg" alt="house" class="infoimg">
+          <span class="middle">
+            <h3><span class="letters" data-text="First of all create an account">First of all create an account</span></h3>
+            <p class="infop">
+              <span class="letters" data-text="Create an account using your email address or social">Create an account using your email address or social</span><br>
+              <span class="letters" data-text="media profile. Quick and straightforward registration">media profile. Quick and straightforward registration</span><br>
+              <span class="letters" data-text="process.">process.</span>
+            </p>
+          </span>
+        </div>
+
+        <div class="midthree">
+          <img src="asset/Frame 15 (1).svg" alt="house" class="infoimg">
+          <span class="middle">
+            <h3><span class="letters" data-text="Track Transactions in Real-Time">Track Transactions in Real-Time</span></h3>
+            <p class="infop">
+              <span class="letters" data-text="Monitor the status of your transactions with instant">Monitor the status of your transactions with instant</span><br>
+              <span class="letters" data-text="updates and notifications.">updates and notifications.</span>
+            </p>
+          </span>
+        </div>
+
+        <div class="midthree">
+          <img src="asset/Frame 15 (2).svg" alt="house" class="infoimg">
+          <span class="middle">
+            <h3><span class="letters" data-text="Access 24/7 Customer Support">Access 24/7 Customer Support</span></h3>
+            <p class="infop">
+              <span class="letters" data-text="Get assistance anytime with our dedicated support">Get assistance anytime with our dedicated support</span><br>
+              <span class="letters" data-text="team ready to help with any issues or questions.">team ready to help with any issues or questions.</span>
+            </p>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="phone-mockup-wrap">
+      <img src="asset/Group 27.svg" alt="phone" width="540" height="710">
+    </div>
+  </div>
+  <script>
+  (function () {
+    const section = document.querySelector(".infotxt-section");
+    if (!section) return;
+
+    const letterBlocks = section.querySelectorAll(".letters");
+
+    // Split text into individual character spans while keeping spaces natural
+    letterBlocks.forEach((block) => {
+      const text = block.getAttribute("data-text") || block.textContent;
+      block.setAttribute("aria-label", text);
+      block.textContent = "";
+
+      for (const ch of text) {
+        const span = document.createElement("span");
+        span.setAttribute("aria-hidden", "true");
+        if (ch === " ") {
+          span.className = "space";
+          span.textContent = " ";
+        } else {
+          span.className = "char";
+          span.textContent = ch;
+        }
+        block.appendChild(span);
+      }
+    });
+
+    const charSpans = section.querySelectorAll(".letters span.char");
+
+    function playRandomFade() {
+      charSpans.forEach((span) => {
+        const delayMs = Math.floor(Math.random() * 650);
+        span.style.animationDelay = `${delayMs}ms`;
+      });
+
+      section.classList.remove("is-animating");
+      void section.offsetWidth;
+      section.classList.add("is-animating");
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            playRandomFade();
+          } else {
+            section.classList.remove("is-animating");
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+
+    observer.observe(section);
+  })();
+</script>
+</section>
+
+
+
+<section class="transactions">
+<div class="transaction-container">
+
+<div class="transaction1">
+<img src="asset/Frame 15 (3).svg" class="uber">
+<span class="middle"> 
+<h4 class="amazon">Amazon</h4> <p class="online">Online Shopping</p>
+</span>
+<span class="amount">-$150.00</span>
+</div>
+
+<div class="transaction2">
+<img src="asset/Frame 15 (4).svg" class="uber">
+<span class="middle"> 
+<h4 class="amazon">Uber</h4> <p class="online">Taxi Services</p>
+</span>
+<span class="amount">-$55.00</span>
+</div>
+
+<div class="transaction3">
+<img src="asset/Frame 15 (5).svg" class="uber">
+<span class="middle"> 
+<h4 class="amazon">PayPal</h4> <p class="online">Money Transfer</p>
+
+</span>
+<span class="amount">-$320.00</span>
+</div>
+
+</div>
+
+<div class="right">
+
+<h2>Transforming 
+<br>Transactions, One 
+<br>Click at a Time.</h2>
+
+<p>Our service is designed to connect the world, offering reliable and 
+<br>accessible financial solutions to everyone, everywhere.</p>
+
+<span class="quote"><img src="asset/Frame 3.svg" class="check"> Track transfers with real-time notifications.</span>
+<span class="quote"><img src="asset/Frame 3.svg" class="check"> Instant transactions, real-time updates.</span>
+
+<button class="getstarted">Get Started</button>
+</div>
+</section>
+
+<!--FAQ-->
+<section class="FAQ">
+  <div class="questions">
+    <span class="faqz">FAQ'S</span>
+
+    <h2>Frequently
+      <br>Asked <br>
+      Questions</h2>
+
+    <span class="question">Ask any questions</span>
+
+    <h3>investo@fintech.com</h3>
+  </div>
+
+  <div class="faq-container">
+    <details class="faq-item">
+      <summary>Can I use the service for business transactions?</summary>
+      <div class="faq-answer">
+        <div class="faq-inner">
+          <div class="faq-preload-bar" aria-hidden="true"></div>
+          <p class="faq-answer-text">Yes, our platform supports both personal and business transactions.<br>
+          Businesses can benefit from our secure and efficient transfer options<br>
+          tailored to their needs.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>What is the maximum amount I can transfer?</summary>
+      <div class="faq-answer">
+        <div class="faq-inner">
+          <div class="faq-preload-bar" aria-hidden="true"></div>
+          <p class="faq-answer-text">There is no fixed transfer limit. The maximum
+          <br>amount you can transfer depends on your account
+          <br>verification level and applicable daily transaction limits.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>How do I update my account information?</summary>
+      <div class="faq-answer">
+        <div class="faq-inner">
+          <div class="faq-preload-bar" aria-hidden="true"></div>
+          <p class="faq-answer-text">You can update your account information by
+          <br>logging into your account and navigating
+          <br>to the "Account Settings" section. From
+          <br>there, you can edit your personal details,
+          <br>contact information, and other account preferences.
+          <br>Remember to save your changes once you're done.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Are there any benefits for frequent users?</summary>
+      <div class="faq-answer">
+        <div class="faq-inner">
+          <div class="faq-preload-bar" aria-hidden="true"></div>
+          <p class="faq-answer-text">Yes! Frequent users can enjoy exclusive benefits
+          such as special rewards, reduced transaction fees,
+          faster transfers, and access to promotional offers.
+          We aim to make every transaction more rewarding for
+          our loyal customers.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can I access my account from multiple devices?</summary>
+      <div class="faq-answer">
+        <div class="faq-inner">
+          <div class="faq-preload-bar" aria-hidden="true"></div>
+          <p class="faq-answer-text">Yes! You can access your account from multiple devices,
+          <br>including smartphones, tablets, and computers. Simply
+          <br>log in using your registered email address or phone
+          <br>number and password.</p>
+        </div>
+      </div>
+    </details>
+  </div>
+  
+</section>
+
+
+<!--TRANSFERS-->
+<section class="transfers">
+<div class="global-transfer">
+<h2>Smooth and Easy 
+<br>International 
+<br>Transfers.</h2>
+
+<p>With user-friendly features, competitive exchange rates, 
+<br>and robust security measures, our platform simplifies <br>
+international transactions.</p>
+
+<span class="quote1"><img src="asset/Frame 3.svg" class="check"> Seamless international money transfers.</span>
+<span class="quote1"><img src="asset/Frame 3.svg" class="check"> Competitive exchange rates offered daily.</span>
+
+<button class="getstarted">Get Started</button>
+</div>
+
+<img src="asset/Frame 46.svg" width="633px" height="487px">
+
+</section>
+
+<!--RATINGS-->
+<section class="ratings">
+
+<div class="platform">
+<span class="people"><img src="asset/Images'.svg"> 120K+</span>
+
+<p>Our platform is a trusted choice for 
+<br>money transfers.</p>
+</div>
+
+
+<div class="platform">
+<span class="people"><img src="asset/star 1.svg"> 4.9</span>
+
+<p>Our high rating proves our platform’s 
+<br>quality and positive global user impact.</p>
+</div>
+
+<div class="platform">
+<span class="people"><img src="asset/location-define 1.svg"> 89+</span>
+
+<p>Our global presence ensures reliable, 
+<br>efficient financial solutions.</p>
+</div>
+</section>
+
+<section>
+  <div class="download">
+    <div class="download-content">
+      <h2>
+        Download Our App Free and
+        <br />
+        Enjoy Exclusive Features!
+      </h2>
+      <p>
+        Enjoy seamless navigation, exclusive content, and personalized experiences right
+        <br />
+        at your fingertips. Don't miss out on this opportunity to enhance your daily routine
+        <br />
+        with our user-friendly, free mobile app.
+      </p>
+      <div class="btn">
+        <button type="button">Get the App</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!--FOOTER-->
+<footer>
+  <div class="policy">
+    <img src="asset/Logo (4).svg" alt="Investo Logo" />
+
+    <h5 class="subscribe rise">Subscribe</h5>
+
+    <p class="rise d-1">
+      Join our newsletter to stay up to date on features and releases.
+    </p>
+
+    <form class="subscribe-box rise d-2">
+      <div class="input-group">
+        <img src="asset/Bank.svg" alt="Icon" />
+        <input type="email" placeholder="Enter your email" required />
+        <button type="submit">Subscribe</button>
+      </div>
+    </form>
+
+    <span class="privacy-text rise d-3">
+      By subscribing you agree to with our <a href="http://127.0.0.1:3000/investo.html?vscode-livepreview=true#">Privacy Policy</a>
+    </span>
+  </div>
+
+  <div class="quick-links">
+    <h5 class="rise">Quick Links</h5>
+    <ul>
+      <li class="rise d-1"><a href="http://127.0.0.1:3000/investo.html?vscode-livepreview=true#">Home</a></li>
+      <li class="rise d-2"><a href="http://127.0.0.1:3000/investo.html?vscode-livepreview=true#">About</a></li>
+      <li class="rise d-3"><a href="http://127.0.0.1:3000/investo.html?vscode-livepreview=true#">Services</a></li>
+      <li class="rise d-3"><a href="http://127.0.0.1:3000/investo.html?vscode-livepreview=true#">Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="quick-links">
+    <h5 class="rise d-1">Products</h5>
+    <ul>
+      <li class="rise d-1"><a href="http://127.0.0.1:3000/investo.html?vscode-livepreview=true#">Ai Assistant</a></li>
+      <li class="rise d-2"><a href="http://127.0.0.1:3000/investo.html?vscode-livepreview=true#">Mobile App</a></li>
+      <li class="rise d-3"><a href="http://127.0.0.1:3000/investo.html?vscode-livepreview=true#">Account</a></li>
+      <li class="rise d-3"><a href="http://127.0.0.1:3000/investo.html?vscode-livepreview=true#">Credit Card</a></li>
+    </ul>
+  </div>
+
+  <div class="quick-links">
+    <h5 class="rise d-2">Company</h5>
+    <ul>
+      <li class="rise d-1"><a href="http://127.0.0.1:3000/investo.html?vscode-livepreview=true#">About</a></li>
+      <li class="rise d-2"><a href="http://127.0.0.1:3000/investo.html?vscode-livepreview=true#">Privacy Policy</a></li>
+      <li class="rise d-3"><a href="http://127.0.0.1:3000/investo.html?vscode-livepreview=true#">Support</a></li>
+      <li class="rise d-3"><a href="http://127.0.0.1:3000/investo.html?vscode-livepreview=true#">Terms of Service</a></li>
+    </ul>
+  </div>
+
+  <div class="copy-right">
+    <span class="rise">Copyright © 2025 Investo. All Rights Reserved</span>
+
+    <div class="social-media">
+      <img src="asset/Facebook.svg" alt="Facebook" />
+      <img src="asset/Twitter.svg" alt="Twitter" />
+      <img src="asset/Instagram.svg" alt="Instagram" />
+      <img src="asset/Youtube.svg" alt="Youtube" />
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    const footer = document.querySelector("footer");
+    if (!footer) return;
+
+    const states = [
+      { bg: "#D1F701", heading: "#171717", body: "#171717", border: "rgba(23, 23, 23, 0.2)" },
+      { bg: "#000000", heading: "#FFFFFF", body: "#D1D5DB", border: "rgba(255, 255, 255, 0.2)" },
+      { bg: "#5945FD", heading: "#FFFFFF", body: "#EDE9FE", border: "rgba(255, 255, 255, 0.22)" },
+      { bg: "#FFFFFF", heading: "#171717", body: "#595959", border: "#e5e7eb" }
+    ];
+
+    footer.style.transition = "background-color 1.5s ease-in-out, color 0.9s ease-in-out";
+
+    let index = 0;
+
+    function updateFooterColors() {
+      const current = states[index];
+      footer.style.setProperty("background-color", current.bg, "important");
+
+      footer.querySelectorAll("h5").forEach((h) => {
+        h.style.transition = "color 0.9s ease-in-out";
+        h.style.setProperty("color", current.heading, "important");
+      });
+
+      footer.querySelectorAll("p, span, a, li").forEach((el) => {
+        if (el.closest(".input-group") || el.tagName === "H5") return;
+        el.style.transition = "color 0.9s ease-in-out";
+        el.style.setProperty("color", current.body, "important");
+      });
+
+      const copyrightBar = footer.querySelector(".copy-right");
+      if (copyrightBar) {
+        copyrightBar.style.transition = "border-top-color 0.9s ease-in-out";
+        copyrightBar.style.setProperty("border-top-color", current.border, "important");
+      }
+
+      index = (index + 1) % states.length;
+    }
+
+    updateFooterColors();
+    setInterval(updateFooterColors, 4500);
+  })();
+</script>
+
+
+</body>
+</html>
